@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Truy cập FoxTruyen</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #020617;
+      --border: #1e293b;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --success: #22c55e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Inter', system-ui, sans-serif;
+      background:
+        radial-gradient(800px 400px at 20% -10%, rgba(56,189,248,.15), transparent 60%),
+        radial-gradient(800px 400px at 80% 110%, rgba(34,211,238,.15), transparent 60%),
+        var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 48px auto;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(2,6,23,.9), rgba(2,6,23,.7));
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px;
+      box-shadow: 0 30px 80px rgba(0,0,0,.55);
+      animation: fadeUp .6s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 4vw, 36px);
+      letter-spacing: -0.02em;
+    }
+
+    .status {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 14px;
+      background: #020617;
+      border: 1px solid var(--border);
+    }
+
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      font-size: 15px;
+    }
+
+    th {
+      background: #020617;
+      color: var(--muted);
+      font-weight: 500;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tr:not(:last-child) td {
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      color: var(--text);
+    }
+
+    .type {
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56,189,248,.12);
+      color: var(--accent);
+      display: inline-block;
+      border: 1px solid rgba(56,189,248,.35);
+    }
+
+    .status-ok {
+      color: var(--success);
+      font-weight: 500;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, rgba(56,189,248,.25), rgba(34,211,238,.15));
+      color: #e6faff;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      border: 1px solid rgba(56,189,248,.6);
+      transition: all .2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 30px rgba(56,189,248,.25);
+    }
+
+    @media (max-width: 600px) {
+      th, td {
+        padding: 12px;
+        font-size: 14px;
+      }
+      .card {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Truy cập FoxTruyen</h1>
+      <div class="status">Tình trạng máy chủ hiện tại</div>
+
+      <table>
+        <tr>
+          <th>Tên miền</th>
+          <th>Loại</th>
+          <th>Trạng thái</th>
+          <th>Hành động</th>
+        </tr>
+        <tr>
+          <td>foxtruyen.net</td>
+          <td><span class="type">Chính</span></td>
+          <td class="status-ok">Hoạt động</td>
+          <td>
+            <a href="https://foxtruyen.net" class="btn" target="_blank">
+              Truy cập →
+            </a>
+          </td>
+        </tr>
+        <tr>
+          <td>foxtruyen2.com</td>
+          <td><span class="type">Phụ</span></td>
+          <td class="status-ok">Hoạt động</td>
+          <td>
+            <a href="https://foxtruyen2.com" class="btn" target="_blank">
+              Truy cập →
+            </a>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
